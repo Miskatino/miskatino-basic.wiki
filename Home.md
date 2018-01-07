@@ -1,1 +1,7 @@
-Welcome to the miskatino-basic wiki!
+These wiki pages collect documentation for Miskatino Basic for driving Microcontrollers (currently Arduino and STM32 ports are created, along with linux port for testing).
+
+[[Miskatino Basic Manual]]
+
+[Youtube Demo](https://www.youtube.com/watch?v=q9JcWGs_VaI) with Miskatino controller, HC-05 bluetooth module and smartphone - creating program to run lights on 7-segment indicator.
+
+[Bluetooth Terminal for Android devices](https://play.google.com/store/apps/details?id=com.github.miskatino.btterm)
