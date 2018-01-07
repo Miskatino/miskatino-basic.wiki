@@ -180,7 +180,7 @@ All these commands will print value of `65`. However there is no straight way to
 
 ---
 
-### Operations in experessions
+### Operations in expressions
 
 **Binary arithmetic operations**
 
