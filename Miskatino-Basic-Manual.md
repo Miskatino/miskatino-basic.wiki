@@ -152,6 +152,56 @@ All these commands will print value of `65`. However there is no straight way to
     DIM C 20 B
     DATA "Hi, Friends!" 13 10 0
 
+**EMIT** - similar to `PRINT`, but outputs character for given ASCII-codes; it is useful to output character with code `10` at the end as a newline:
+
+    EMIT 65; 10
+    A
+    EMIT 'A + 5; 'A + 0x25; 10
+    Ff
+
 **POKE** - puts data byte into memory address (register, or io-port) - is mainly useful to control special hardware of microcontroller, according to specification of given chip; 32-bit versions also have **POKE2** and **POKE4** commands, which work with 2 and 4-byte values respectively.
 
     POKE 0x80002540; 0b11001001
+
+### Operations in experssions
+
+**Binary arithmetic operations**
+
+`+`, `-`, `*`, `/` - all work as expected, division is integer; `%` is modulo operation
+
+**Relational operations**
+
+`<`, `<=`, `=`, `<>`, `>=`, `>` - all return `1` if the condition is true and `0` otherwise
+
+**Unary operators**
+
+`-` and `!` - are arithmetic negation and logic inversion respectively
+
+**Logic operators**
+
+`&` and `|` could be used in logic expressions for `AND` and `OR` respectively
+
+### Built-in Functions
+
+**ABS** - absolute value of an argument
+
+    PRINT ABS(8-13)
+    5
+
+**KEY** - reads character from console (UART), in non-blocking fashion; returns either ASCII-code or `-1`; useful for interactive control of robots, leds etc; argument should be non-zero if character should be removed from input; the following code waits while some key is pressed and then prints its code:
+
+     10 IF KEY(0) < 0; GOTO 10
+     20 PRINT KEY(1)
+
+**PEEK** - reads byte from given memory address (register, or io-port) - so it is complementary to `POKE`; on 32-bit platforms PEEK2 and PEEK4 versions are available for fetching 2-byte and 4-byte values from memory:
+
+    PRINT PEEK(0x86)
+
+**PIN** - reads logical signal (0, 1) from the given pin
+
+     10 IF PIN(8) <> 0; GOTO 10
+
+**ADC** - reads voltage from given analog input; value range is specific to platform - it is `0...1023` on Arduino and `0...4095` on STM32; ADC(-1) returns supply voltage measured in millivolts
+
+    PRINT ADC(-1)
+    2856
