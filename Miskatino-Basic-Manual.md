@@ -1,0 +1,12 @@
+- `PRINT` - prints integer value or constant string (double-quoted) to serial console
+- `INPUT` - allows to read integer value
+- `REM` - just a comment line
+- `IF` - conditional execution, i.e. `if x<0; goto 50` (note semicolon instead of "then")
+- `GOTO` - jump to line number
+- `GOSUB` - subroutine call to line number
+- `RETURN` - return from subroutine
+- `END` - stop execution (e.g. end main code to prevent running into subroutine lines)
+- `DIM` - allocate an array (integer or byte)
+- `DATA` - load values to previously allocated array
+- `PIN` - to control the pin output signal (0, 1) or make it input (-1)
+- `POKE` - to put data byte into memory address (register, or io-port)
