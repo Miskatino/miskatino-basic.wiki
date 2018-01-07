@@ -1,7 +1,11 @@
 ### Contents
 
 1. [Overview](#overview)
-2. [Simple commands and program](#simple-commands-and-program)
+1. [Simple commands and program](#simple-commands-and-program)
+1. [Expressions and Variables](#expressions-and-variables)
+1. [Commands explanation](#commands-explanation)
+1. [Operations in expressions](#operations-in-expressions)
+1. [Built-in Functions](#built-in-functions)
 
 ### Overview
 
@@ -176,7 +180,7 @@ All these commands will print value of `65`. However there is no straight way to
 
 ---
 
-### Operations in experssions
+### Operations in experessions
 
 **Binary arithmetic operations**
 
