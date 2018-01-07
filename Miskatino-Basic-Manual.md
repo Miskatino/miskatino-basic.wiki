@@ -1,3 +1,8 @@
+### Contents
+
+1. [Overview](#overview)
+2. [Simple commands and program](#simple-commands-and-program)
+
 ### Overview
 
 Miskatino Basic allows you to interact with microcontroller in "live mode". You may either enter commands to be executed at once, or store them as a program memory and launch as a whole when the program is completed.
@@ -19,6 +24,8 @@ and hit enter to execute it. You may see the response like this:
 which, besides showing that controller is working, briefly gives some information on the state of memory etc (details would be given later).
 
 If you couldn't see anything being typed, then either Miskatino is not connected properly, or is already running a command. You may try to execute BREAK (with Ctrl-C or dedicated zigzag-like button on a android bluetooth terminal). If it works, Miskatino will print `BREAK` and should then respond to your commands.
+
+---
 
 ### Simple commands and program
 
@@ -46,6 +53,8 @@ When you enter program lines, they are not executed immediately. But you then ca
     135
     End of code
 
+---
+
 ### Expressions and Variables
 
 A few more words on expressions and variables, which were presented to us above. All expressions in Miskatino Basic are calculated in integers, as floating point variables are comparatively rarely needed in microcontrollers world, and as their calculation is slower on small processors.
@@ -67,6 +76,8 @@ Numbers could be entered in decimal, hexadecimal, binary, octal formats and also
     PRINT 'A; " char constant"
 
 All these commands will print value of `65`. However there is no straight way to print value non-decimal form.
+
+---
 
 ### Commands explanation
 
@@ -163,6 +174,8 @@ All these commands will print value of `65`. However there is no straight way to
 
     POKE 0x80002540; 0b11001001
 
+---
+
 ### Operations in experssions
 
 **Binary arithmetic operations**
@@ -180,6 +193,8 @@ All these commands will print value of `65`. However there is no straight way to
 **Logic operators**
 
 `&` and `|` could be used in logic expressions for `AND` and `OR` respectively
+
+---
 
 ### Built-in Functions
 
