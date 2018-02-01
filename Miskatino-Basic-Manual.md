@@ -6,6 +6,7 @@
 1. [Commands explanation](#commands-explanation)
 1. [Operations in expressions](#operations-in-expressions)
 1. [Built-in Functions](#built-in-functions)
+1. [System Commands](#system-commands)
 
 ### Overview
 
@@ -224,3 +225,25 @@ All these commands will print value of `65`. However there is no straight way to
 
     PRINT ADC(-1)
     2856
+
+---
+
+### System Commands
+
+There are commands which could only be executed directly, not as lines of program:
+
+`LIST` - lists the lines of program in memory, optionally starting line and page size could be specified (e.g. `LIST 1 10` - print up to ten lines from the very first); without arguments in prints each time the next page until program ends.
+
+`SAVE` - saves the program into persistent memory, so it could be loaded later (and after reset / power off).
+
+`LOAD` - loads previously saved program; current program in memory is lost.
+
+`RESET` - clears memory, forgetting current program (but it doesn't remove it from persistent memory, unless `SAVE` is executed after).
+
+`RUN` - runs the program; it saves program before run, so it is not lost if anything goes wrong; program already running could be interrupted with `Ctrl-C` (char with ascii code 3).
+
+`STEP` - executes single (next) line of code; optional numeric argument could be given to execute several lines
+at once.
+
+`INFO` - prints how much bytes of memory is taken currently by program and by data; note that until assignment or DIM statements are executed, the memory is not reserved for their variables (i.e. just adding them to program without running does not yet consume memory); also prints the number of next line to be executed by `STEP`.
+
