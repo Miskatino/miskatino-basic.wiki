@@ -1,4 +1,4 @@
-# Example: HC-SR04 distance sensor and 2-digit LED display
+# Example: distance sensor and LED display
 
 This program reads distance from HC-SR04 sensor (pin 2 trigger, pin 3 echo) and displays value on the 2-digit seven-segment LED display (6, 5 - anodes, 7...13 cathodes via 1k resistors)
 
