@@ -5,6 +5,7 @@ These wiki pages collect documentation for Miskatino Basic for driving Microcont
 **[[Miskatino Basic Manual]]**
 
 [[Example with distance sensor HC-SR04 and LED display|example-01]]
+
 [[Example with gyroscope-accelerometer MPU-6050 and two LEDs|example-02]]
 
 ---
