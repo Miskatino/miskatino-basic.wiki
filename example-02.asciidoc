@@ -15,7 +15,7 @@ not original as it has only one accelerometer axis working (while gyro works all
     13 gosub 300
     14 i2=0x823
     15 gosub 300
-    
+     
     19 rem Read Fifo in Loop
     20 i2=0x72
     21 gosub 100
@@ -38,7 +38,7 @@ not original as it has only one accelerometer axis working (while gyro works all
     81 pin 0;v<-7000
     82 pin 2;v>7000
     85 goto 20
-    
+     
     100 rem Read Register
     104 pin 7;0
     105 pin 6;0
@@ -62,7 +62,7 @@ not original as it has only one accelerometer axis working (while gyro works all
     170 pin 6;-1
     175 pin 7;-1
     180 return
-    
+     
     200 rem Exchange Byte
     201 ir = 0
     202 ii = 0
@@ -78,7 +78,7 @@ not original as it has only one accelerometer axis working (while gyro works all
     245 ib = 1-pin(7)
     250 pin 6;0
     255 return
-    
+     
     300 rem Write Register
     304 pin 7;0
     305 pin 6;0
