@@ -211,6 +211,13 @@ _Older versions supported reading several variables, but later this was removed 
      10 IF KEY(0) < 0; GOTO 10
      20 PRINT KEY(1)
 
+**MS** - returns current time in milliseconds (e.g. from the last reset, but depends on platform), divided
+by the value passed as argument (or "as is" if divisor is less than 2). The following will print values incrementing every second:
+
+    10 PRINT MS(1000)
+    20 DELAY 310
+    30 GOTO 10
+
 **PEEK** - reads byte from given memory address (register, or io-port) - so it is complementary to `POKE`; on 32-bit platforms PEEK2 and PEEK4 versions are available for fetching 2-byte and 4-byte values from memory:
 
     PRINT PEEK(0x86)
