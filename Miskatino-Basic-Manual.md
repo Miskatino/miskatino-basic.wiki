@@ -111,9 +111,9 @@ _Older versions supported reading several variables, but later this was removed 
 
 **IF** - conditional execution; it takes expression and another command, separated by semicolon (instead of "then"); the command is executed if expression calculates to non-zero (relational operations execute to non-zero if relation is correct):
 
-   IF X % 2 = 1; PRINT "odd number"
-   IF X % 2; PRINT "odd number"
-   IF X < 0; PRINT "negative"
+    IF X % 2 = 1; PRINT "odd number"
+    IF X % 2; PRINT "odd number"
+    IF X < 0; PRINT "negative"
 
 **DELAY** - makes execution pause for given amount of milliseconds; e.g. here is waiting for 5 seconds:
 
