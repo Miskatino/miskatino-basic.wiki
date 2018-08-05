@@ -95,16 +95,14 @@ All these commands will print value of `65`. However there is no straight way to
     PRINT "Your age is less than: "; 7*11*13; " years"
     Your age is less than 1001 years
 
-**INPUT** - allows to read integer value into variable; several variables could be given, separated by semicolons:
+**INPUT** - allows to read integer value into variable:
 
     INPUT a
     ? 11
     PRINT a; " squared is "; a*a
     11 squared is 121
-    INPUT b;c;d
-    ? 2
-    ? 345
-    ? 18
+
+_Older versions supported reading several variables, but later this was removed as virtually useless feature._
     
 **REM** - just a comment line, everything in the line is ignored. On platforms with small memory (like Arduino) you will not like adding many comments as they consume proportional amount of RAM.
 
@@ -247,3 +245,4 @@ at once.
 
 `INFO` - prints how much bytes of memory is taken currently by program and by data; note that until assignment or DIM statements are executed, the memory is not reserved for their variables (i.e. just adding them to program without running does not yet consume memory); also prints the number of next line to be executed by `STEP`.
 
+`QUIT` - return to OS - this is only supported in linux version (as one has nowhere to quit when running on the real chip).
