@@ -1,5 +1,7 @@
 # Miskatino Help Resources
 
+These are for [Miskatino BASIC](https://github.com/Miskatino/miskatino-basic) project, which allows programming Arduinos and other Microcontrollers in interactive BASIC language.
+
 ### Manuals
 
 **[[Miskatino BASIC Manual]]** - currently the full reference of the language, its commands and functions.
