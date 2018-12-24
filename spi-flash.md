@@ -52,6 +52,15 @@ For 16 MHz Arduino Mini / Nano / Duemilanove fuses could be like this:
 
     E: 07, H: D9, L: FF
 
+For 8 MHz version without quartz, using internal clock (of the same Atmega328p-based boards) change the lower fuse:
+
+    E: 07, H: D9, L: E2
+
+And if you prefer to leave default fuses on the same chip (the same with `L:62`), you got 1 MHz internal clock
+which can be great for saving energy (it consumes around 1 mA then) - though UART will run at 14400 and all
+delays are multiplied by 8. Nevertheless it may be quite ok for projects using SPI/I2C/GPIO only and not
+requiring fast processing. ADC will slow down also (though its prescaler could be updated by program).
+
 Note that AvrDude swaps E and H when printing out (obvious bug). To write them we use the first command with addition:
 
     -U efuse:w:0x07:m
