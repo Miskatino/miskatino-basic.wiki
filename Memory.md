@@ -21,3 +21,5 @@ And it can collide with variables eventually if not enough free space left :(
 
 **Program space** resides in the second part (i.e. starting at `dataSpace + VARS_SPACE_SIZE`). The first two
 bytes here describe the program length. Further text lines follows, each preceded by two bytes line number.
+
+**Line being entered in interfactive mode** has its own buffer, with spare space to perform encoding to tokens.
